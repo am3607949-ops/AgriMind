@@ -1,5 +1,9 @@
 # AgriMind-AI: Complete AI-Powered Agriculture Platform
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/am3607949-ops/AgriMind?quickstart=1)
+
+**Run it from GitHub:** click the button above. The Codespace installs everything, builds the UI and starts the app on port 8000; open the forwarded port (Ports tab) to use it.
+
 **AgriMind-AI** is an intelligent enterprise agricultural technology ecosystem connecting farmers who produce crops with factories that require agricultural raw materials. The platform integrates a deterministic AI smart matching engine, an AI Data Analysis Studio with conversational dataset questioning, and machine learning modules for crop price forecasting, yield estimation, factory demand projection, and smart irrigation advisory.
 
 ---
