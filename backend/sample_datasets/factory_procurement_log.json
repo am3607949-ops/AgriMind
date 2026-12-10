@@ -1,0 +1,402 @@
+[
+  {
+    "PO_Number": "PO-2026-200",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 405.0,
+    "Fulfillment_Days": 4,
+    "Quality_Inspection_Score": 91.9,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 44378.68
+  },
+  {
+    "PO_Number": "PO-2026-201",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 386.0,
+    "Fulfillment_Days": 6,
+    "Quality_Inspection_Score": 85.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 139133.26
+  },
+  {
+    "PO_Number": "PO-2026-202",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 166.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 98.1,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 185510.26
+  },
+  {
+    "PO_Number": "PO-2026-203",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 261.0,
+    "Fulfillment_Days": 5,
+    "Quality_Inspection_Score": 84.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 209930.23
+  },
+  {
+    "PO_Number": "PO-2026-204",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Processing Potatoes",
+    "Quantity_Tons": 215.0,
+    "Fulfillment_Days": 16,
+    "Quality_Inspection_Score": 88.7,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 140363.05
+  },
+  {
+    "PO_Number": "PO-2026-205",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 353.0,
+    "Fulfillment_Days": 14,
+    "Quality_Inspection_Score": 86.5,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 201819.72
+  },
+  {
+    "PO_Number": "PO-2026-206",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 354.0,
+    "Fulfillment_Days": 11,
+    "Quality_Inspection_Score": 82.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 221780.02
+  },
+  {
+    "PO_Number": "PO-2026-207",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 78.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 89.9,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 164586.48
+  },
+  {
+    "PO_Number": "PO-2026-208",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 70.0,
+    "Fulfillment_Days": 4,
+    "Quality_Inspection_Score": 87.2,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 49965.9
+  },
+  {
+    "PO_Number": "PO-2026-209",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Processing Potatoes",
+    "Quantity_Tons": 111.0,
+    "Fulfillment_Days": 11,
+    "Quality_Inspection_Score": 88.3,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 151278.17
+  },
+  {
+    "PO_Number": "PO-2026-210",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 345.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 90.3,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 226896.41
+  },
+  {
+    "PO_Number": "PO-2026-211",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 361.0,
+    "Fulfillment_Days": 7,
+    "Quality_Inspection_Score": 89.5,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 208921.79
+  },
+  {
+    "PO_Number": "PO-2026-212",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 215.0,
+    "Fulfillment_Days": 18,
+    "Quality_Inspection_Score": 98.6,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 38018.27
+  },
+  {
+    "PO_Number": "PO-2026-213",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 486.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 96.0,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 167495.28
+  },
+  {
+    "PO_Number": "PO-2026-214",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 404.0,
+    "Fulfillment_Days": 7,
+    "Quality_Inspection_Score": 98.8,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 39751.18
+  },
+  {
+    "PO_Number": "PO-2026-215",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Processing Potatoes",
+    "Quantity_Tons": 147.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 86.0,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 194558.41
+  },
+  {
+    "PO_Number": "PO-2026-216",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 436.0,
+    "Fulfillment_Days": 6,
+    "Quality_Inspection_Score": 98.8,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 196680.47
+  },
+  {
+    "PO_Number": "PO-2026-217",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 440.0,
+    "Fulfillment_Days": 6,
+    "Quality_Inspection_Score": 82.3,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 151603.38
+  },
+  {
+    "PO_Number": "PO-2026-218",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 169.0,
+    "Fulfillment_Days": 6,
+    "Quality_Inspection_Score": 94.6,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 185318.03
+  },
+  {
+    "PO_Number": "PO-2026-219",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 400.0,
+    "Fulfillment_Days": 12,
+    "Quality_Inspection_Score": 92.1,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 133325.32
+  },
+  {
+    "PO_Number": "PO-2026-220",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 402.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 93.2,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 123479.14
+  },
+  {
+    "PO_Number": "PO-2026-221",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 499.0,
+    "Fulfillment_Days": 17,
+    "Quality_Inspection_Score": 88.8,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 130407.8
+  },
+  {
+    "PO_Number": "PO-2026-222",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 455.0,
+    "Fulfillment_Days": 9,
+    "Quality_Inspection_Score": 92.3,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 52131.19
+  },
+  {
+    "PO_Number": "PO-2026-223",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 498.0,
+    "Fulfillment_Days": 12,
+    "Quality_Inspection_Score": 87.0,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 46323.37
+  },
+  {
+    "PO_Number": "PO-2026-224",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 343.0,
+    "Fulfillment_Days": 16,
+    "Quality_Inspection_Score": 91.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 117465.04
+  },
+  {
+    "PO_Number": "PO-2026-225",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 203.0,
+    "Fulfillment_Days": 11,
+    "Quality_Inspection_Score": 88.8,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 92197.9
+  },
+  {
+    "PO_Number": "PO-2026-226",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 165.0,
+    "Fulfillment_Days": 6,
+    "Quality_Inspection_Score": 93.7,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 39433.66
+  },
+  {
+    "PO_Number": "PO-2026-227",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 244.0,
+    "Fulfillment_Days": 15,
+    "Quality_Inspection_Score": 94.6,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 144619.71
+  },
+  {
+    "PO_Number": "PO-2026-228",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Processing Tomatoes",
+    "Quantity_Tons": 105.0,
+    "Fulfillment_Days": 9,
+    "Quality_Inspection_Score": 96.9,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 211639.81
+  },
+  {
+    "PO_Number": "PO-2026-229",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 320.0,
+    "Fulfillment_Days": 9,
+    "Quality_Inspection_Score": 83.8,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 58266.99
+  },
+  {
+    "PO_Number": "PO-2026-230",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 431.0,
+    "Fulfillment_Days": 9,
+    "Quality_Inspection_Score": 96.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 49700.34
+  },
+  {
+    "PO_Number": "PO-2026-231",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Processing Potatoes",
+    "Quantity_Tons": 152.0,
+    "Fulfillment_Days": 10,
+    "Quality_Inspection_Score": 96.4,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 155933.91
+  },
+  {
+    "PO_Number": "PO-2026-232",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 131.0,
+    "Fulfillment_Days": 15,
+    "Quality_Inspection_Score": 95.0,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 100470.04
+  },
+  {
+    "PO_Number": "PO-2026-233",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Egyptian Cotton",
+    "Quantity_Tons": 305.0,
+    "Fulfillment_Days": 10,
+    "Quality_Inspection_Score": 83.2,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 44727.9
+  },
+  {
+    "PO_Number": "PO-2026-234",
+    "Factory": "Delta Sugar Mills",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 239.0,
+    "Fulfillment_Days": 9,
+    "Quality_Inspection_Score": 84.7,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 180143.13
+  },
+  {
+    "PO_Number": "PO-2026-235",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Durum Wheat",
+    "Quantity_Tons": 120.0,
+    "Fulfillment_Days": 16,
+    "Quality_Inspection_Score": 92.5,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 83502.11
+  },
+  {
+    "PO_Number": "PO-2026-236",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Sugar Beet",
+    "Quantity_Tons": 323.0,
+    "Fulfillment_Days": 10,
+    "Quality_Inspection_Score": 86.6,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 99212.16
+  },
+  {
+    "PO_Number": "PO-2026-237",
+    "Factory": "Nile Processing Sadat",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 355.0,
+    "Fulfillment_Days": 13,
+    "Quality_Inspection_Score": 90.3,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 34764.73
+  },
+  {
+    "PO_Number": "PO-2026-238",
+    "Factory": "Cairo Agro-Juice",
+    "Crop": "Processing Potatoes",
+    "Quantity_Tons": 75.0,
+    "Fulfillment_Days": 7,
+    "Quality_Inspection_Score": 87.1,
+    "On_Time_Delivery": true,
+    "Contract_Value_USD": 189980.15
+  },
+  {
+    "PO_Number": "PO-2026-239",
+    "Factory": "Alexandria Milling Co.",
+    "Crop": "Valencia Oranges",
+    "Quantity_Tons": 198.0,
+    "Fulfillment_Days": 4,
+    "Quality_Inspection_Score": 90.5,
+    "On_Time_Delivery": false,
+    "Contract_Value_USD": 62774.38
+  }
+]
